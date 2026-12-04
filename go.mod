@@ -3,7 +3,7 @@ module github.com/gmb-eudi/go-verifier-helpers
 go 1.27.4
 
 require (
-	github.com/alicebob/miniredis/v2 v2.40.0
+	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/go-quicktest/qt v1.102.0
 	github.com/valkey-io/valkey-go v1.0.80
 )
