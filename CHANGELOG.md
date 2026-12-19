@@ -3,6 +3,14 @@
 Notable changes to this library, newest first. Versions are git tags; this file is written
 for whoever bumps the dependency.
 
+## v0.0.8
+
+No source change: every exported symbol, signature and behaviour is as in v0.0.7.
+
+### Changed
+
+- `github.com/valkey-io/valkey-go` v1.0.80 → v1.0.81.
+
 ## v0.0.7
 
 **Requires Go 1.27.5** (was 1.27.4), so a consumer on an older toolchain will not build this version. No source change: every exported symbol, signature and behaviour is as in v0.0.6.
